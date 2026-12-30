@@ -3659,7 +3659,7 @@ const trips = [
         "id": 23014,
         "destination": "TASHKENT La capitale",
         "date": "2026-09-21",
-        "image": "TASHKENT.jpg",
+        "image": "Tashkent-Tower.jpg",
         "description": "TASHKENT -ATECA Hotel Suite - 307 - giorno 8",
         "price": "\u20ac4,360,00"
     }
